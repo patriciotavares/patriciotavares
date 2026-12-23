@@ -10,7 +10,7 @@
 
 ### Sobre mim
 
-Atuo no **setor bancário de varejo**, tenho **MBA em Investimentos e Blockchain** e dedico este espaço a construir projetos open source na interseção entre **Inteligência Artificial, mercado financeiro, governança de modelos e Web3**.
+Atuo no **setor bancário de varejo**, sou **graduado em Gestão Financeira**, tenho **MBA em Investimentos e Blockchain** e **MBA em Data Science, Big Data e IA para Negócios**, e dedico este espaço a construir projetos open source na interseção entre **Inteligência Artificial, mercado financeiro, governança de modelos e Web3**.
 
 Meu foco é transformar temas complexos — como dados macroeconômicos públicos, crédito explicável, segurança de contratos inteligentes e fluxos de trabalho com agentes de IA — em ferramentas práticas, auditáveis e bem documentadas usando **Claude Code**.
 
