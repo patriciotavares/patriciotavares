@@ -35,7 +35,7 @@ Kit open source em português brasileiro para uso do **Claude Code** em Finança
 | [`claude-fin-workflows`](https://github.com/patriciotavares/claude-fin-workflows) | Fluxos, templates, comandos slash e hooks de segurança para Claude Code em Finanças e Web3 | ✅ Publicado (`v0.1.0`) |
 | [`bcb-b3-ai-analyst`](https://github.com/patriciotavares/bcb-b3-ai-analyst) | Análise automatizada de dados públicos do Banco Central (SGS) e B3 com sínteses executivas por IA | ✅ Publicado |
 | [`onchain-risk-radar`](https://github.com/patriciotavares/onchain-risk-radar) | Monitoramento de carteiras EVM públicas, stablecoins e RWAs com alertas de risco | ✅ Publicado |
-| `explainable-credit-lab` | Laboratório de modelos de risco de crédito explicável (XAI) e trilhas de auditoria com dados sintéticos | 📋 Planejado |
+| [`explainable-credit-lab`](https://github.com/patriciotavares/explainable-credit-lab) | Laboratório de modelos de risco de crédito explicável (XAI) e trilhas de auditoria com dados sintéticos | ✅ Publicado |
 | `tradfi-web3-copilot` | Aplicação full-stack integrando carteira tradicional e cripto com agentes de rebalanceamento e CI/CD | 📋 Planejado |
 
 ---
